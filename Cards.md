@@ -54,9 +54,9 @@ Tarot cards also have their charged version, these are simply a more powerful ve
 ## VIII - Justice _*_
 ![](https://i.ibb.co/hRyJrVs/Pickup-VIII-Justice-icon-scaled-6x-pngcrushed.png)
 
-**Description:** Drops an apple, a random pickaxe (except netherite pickaxe), a bomb and a random mineral.
+**Description:** Drops 1 heart\, 1 key\, 1 bomb and 1 coin.
 
-**Charged:** Drops 3 red hearts, a diamond pickaxe, some bombs and a random mineral (netherite included).
+**Charged:** Drops 3 red hearts, a diamond pickaxe, some bombs and a random mineral (netherite included). _*_
 ## IX- The Hermit
 ![](https://i.ibb.co/0MptzmL/Pickup-IX-The-Hermit-icon-scaled-6x-pngcrushed.png)
 
