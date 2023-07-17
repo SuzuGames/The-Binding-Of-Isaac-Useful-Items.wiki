@@ -51,12 +51,12 @@ Tarot cards also have their charged version, these are simply a more powerful ve
 **Description:** Gives you temporary invulnerability, speed and strenght.
 
 **Charged:** Gives you temporary invulnerability\, speed and strenght for a little more time.
-## VIII - Justice _*_
+## VIII - Justice
 ![](https://i.ibb.co/hRyJrVs/Pickup-VIII-Justice-icon-scaled-6x-pngcrushed.png)
 
 **Description:** Drops 1 heart\, 1 key\, 1 bomb and 1 coin.
 
-**Charged:** Drops 3 red hearts, a diamond pickaxe, some bombs and a random mineral (netherite included). _*_
+**Charged:** Drops 1-3 hearst, 1-3 keys, 1-3 bombs and 1-3 coins.
 ## IX- The Hermit
 ![](https://i.ibb.co/0MptzmL/Pickup-IX-The-Hermit-icon-scaled-6x-pngcrushed.png)
 
